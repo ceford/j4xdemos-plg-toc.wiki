@@ -45,7 +45,7 @@ below).
 ```xml
     <?xml version="1.0" encoding="UTF-8"?>
     <extension type="plugin" version="4.0" method="upgrade" group="content">
-        <name>PLG_J4XDEMOSTOC</name>
+        <name>plg_content_j4xdemostoc</name>
         <creationDate>August 2019</creationDate>
         <author>Clifford E Ford</author>
         <authorEmail>cliff@ford.myzen.co.uk</authorEmail>
@@ -55,7 +55,7 @@ below).
         <!--  The version string is recorded in the components table -->
         <version>0.1.0</version>
         <!-- The description is optional and defaults to the name -->
-        <description>PLG_J4XDEMOSTOC_XML_DESCRIPTION</description>
+        <description>PLG_CONTENT_J4XDEMOSTOC_XML_DESCRIPTION</description>
     
         <files>
             <filename plugin="j4xdemostoc">j4xdemostoc.php</filename>
@@ -72,33 +72,33 @@ below).
                     <field
                         name="help"
                         type="text"
-                        label="PLG_J4XDEMOSTOC_PARAMS_APPLIES_LABEL"
-                        description="PLG_J4XDEMOSTOC_PARAMS_APPLIES_DESC"
-                        default="PLG_J4XDEMOSTOC_PARAMS_APPLIES_DEFAULT"
+                        label="PLG_CONTENT_J4XDEMOSTOC_PARAMS_APPLIES_LABEL"
+                        description="PLG_CONTENT_J4XDEMOSTOC_PARAMS_APPLIES_DESC"
+                        default="PLG_CONTENT_J4XDEMOSTOC_PARAMS_APPLIES_DEFAULT"
                         readonly="readonly"
                     />
     
                     <field 
                         name="toc_class"
                         type="list"
-                        label="PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_LABEL"
-                        description="PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_DESC"
+                        label="PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_LABEL"
+                        description="PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_DESC"
                         default="light"
                     >
-                        <option value="light">PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_LIGHT</option>
-                        <option value="info">PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_INFO</option>
-                        <option value="primary">PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_PRIMARY</option>
-                        <option value="secondary">PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_SECONDARY</option>
-                        <option value="success">PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_SUCCESS</option>
-                        <option value="danger">PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_DANGER</option>
-                        <option value="warning">PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_WARNING</option>
+                        <option value="light">PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_LIGHT</option>
+                        <option value="info">PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_INFO</option>
+                        <option value="primary">PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_PRIMARY</option>
+                        <option value="secondary">PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_SECONDARY</option>
+                        <option value="success">PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_SUCCESS</option>
+                        <option value="danger">PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_DANGER</option>
+                        <option value="warning">PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_WARNING</option>
                     </field>
     
                     <field 
                         name="toc_head_class"
                         type="list"
-                        label="PLG_J4XDEMOSTOC_PARAMS_CARD_HEAD_CLASS_LABEL"
-                        description="PLG_J4XDEMOSTOC_PARAMS_CARD_HEAD_CLASS_DESC"
+                        label="PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_HEAD_CLASS_LABEL"
+                        description="PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_HEAD_CLASS_DESC"
                         default="center"
                     >
                         <option value="center">center</option>
@@ -108,8 +108,8 @@ below).
                     <field 
                         name="list_indent"
                         type="list"
-                        label="PLG_J4XDEMOSTOC_PARAMS_CONTENTS_INDENT_LABEL"
-                        description="PLG_J4XDEMOSTOC_PARAMS_CONTENTS_INDENT_DESC"
+                        label="PLG_CONTENT_J4XDEMOSTOC_PARAMS_CONTENTS_INDENT_LABEL"
+                        description="PLG_CONTENT_J4XDEMOSTOC_PARAMS_CONTENTS_INDENT_DESC"
                         default="1"
                     >
                         <option value="1">1rem</option>
@@ -134,33 +134,33 @@ placeholder but would then be untranslatable.
 
 The en-GB.plg\_content\_j4xdemostoc.sys.ini file:
 
-    PLG_J4XDEMOSTOC="Content J4xdemos ToC"
-    PLG_J4XDEMOSTOC_XML_DESCRIPTION="Render Article Table of Contents."
+    PLG_CONTENT_J4XDEMOSTOC="Content J4xdemos ToC"
+    PLG_CONTENT_J4XDEMOSTOC_XML_DESCRIPTION="Render Article Table of Contents."
 
 The en-GB.plg\_content\_j4xdemostoc.ini file:
 
-    PLG_J4XDEMOSTOC_CONTENTS="Contents"
+    PLG_CONTENT_J4XDEMOSTOC_CONTENTS="Contents"
     
-    PLG_J4XDEMOSTOC_PARAMS_APPLIES_LABEL="Applies to"
-    PLG_J4XDEMOSTOC_PARAMS_APPLIES_DESC="Usage: {ToC} or {toc} in the article where the rable of contents is to appear."
-    PLG_J4XDEMOSTOC_PARAMS_APPLIES_DEFAULT="Articles"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_APPLIES_LABEL="Applies to"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_APPLIES_DESC="Usage: {ToC} or {toc} in the article where the rable of contents is to appear."
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_APPLIES_DEFAULT="Articles"
     
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_LABEL="Contents card class"
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_DESC="For card and border colours"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_LABEL="Contents card class"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_DESC="For card and border colours"
     
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_LIGHT="Bootstrap light: Light grey"
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_INFO="Bootstrap info: Aquamarine"
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_PRIMARY="Bootstrap primary: Blue"
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_SECONDARY="Bootstrap secondary: Grey"
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_SUCCESS="Bootstrap success: Green"
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_DANGER="Bootstrap danger: Red"
-    PLG_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_WARNING="Bootstrap Warning: Yellow"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_LIGHT="Bootstrap light: Light grey"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_INFO="Bootstrap info: Aquamarine"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_PRIMARY="Bootstrap primary: Blue"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_SECONDARY="Bootstrap secondary: Grey"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_SUCCESS="Bootstrap success: Green"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_DANGER="Bootstrap danger: Red"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_CLASS_OPTION_WARNING="Bootstrap Warning: Yellow"
     
-    PLG_J4XDEMOSTOC_PARAMS_CARD_HEAD_CLASS_LABEL="Card heading class"
-    PLG_J4XDEMOSTOC_PARAMS_CARD_HEAD_CLASS_DESC="Should the word 'Contents' appear at the left or center?"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_HEAD_CLASS_LABEL="Card heading class"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CARD_HEAD_CLASS_DESC="Should the word 'Contents' appear at the left or center?"
     
-    PLG_J4XDEMOSTOC_PARAMS_CONTENTS_INDENT_LABEL="List item indent"
-    PLG_J4XDEMOSTOC_PARAMS_CONTENTS_INDENT_DESC="The distance to indent the content list links in rem units."
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CONTENTS_INDENT_LABEL="List item indent"
+    PLG_CONTENT_J4XDEMOSTOC_PARAMS_CONTENTS_INDENT_DESC="The distance to indent the content list links in rem units."
 
 ## The Plugin Administration Form
 
