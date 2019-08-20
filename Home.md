@@ -40,7 +40,9 @@ install code what goes where. As type ***plugin*** in the
 site\_root/plugins/content/j4xdemostoc. The languages destination folder
 is site\_root/administrator/language. The ***config*** section is used
 to set parameters in the plugin administration interface (described
-below).
+below). By convention the <name> translation key is in lower case. All
+other translation keys are upper case and include the group after the 
+type code, in this case PLG_CONTENT_J4XDEMOSTOC_usage.
 
 ```xml
     <?xml version="1.0" encoding="UTF-8"?>
